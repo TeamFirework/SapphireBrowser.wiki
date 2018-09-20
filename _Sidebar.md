@@ -1,5 +1,5 @@
 ## Sapphire
 <details>
-<summary> **Help & General** </summary>
+<summary><b>Help & General</b></summary>
 - [Wiki Home](https://github.com/TeamFirework/SapphireBrowser/wiki/)
 </details>
